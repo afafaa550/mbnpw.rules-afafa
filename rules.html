@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Правила сообщества</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%);
+            min-height: 100vh;
+            color: #e0e0e0;
+            padding: 40px 20px;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 40px;
+            padding: 30px;
+            background: linear-gradient(135deg, #e94560, #533483);
+            border-radius: 20px;
+            box-shadow: 0 10px 40px rgba(233, 69, 96, 0.3);
+        }
+
+        .header h1 {
+            font-size: 2.2em;
+            color: #fff;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+
+        .header p {
+            margin-top: 15px;
+            font-size: 1.1em;
+            color: #f0d0d0;
+            line-height: 1.6;
+        }
+
+        .rule-card {
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(10px);
+            border-radius: 16px;
+            padding: 25px 30px;
+            margin-bottom: 20px;
+            border-left: 5px solid;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .rule-card:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 25px rgba(0,0,0,0.3);
+        }
+
+        .rule-card:nth-child(1) { border-color: #e94560; }
+        .rule-card:nth-child(2) { border-color: #f5a623; }
+        .rule-card:nth-child(3) { border-color: #50c878; }
+        .rule-card:nth-child(4) { border-color: #4a90d9; }
+        .rule-card:nth-child(5) { border-color: #9b59b6; }
+
+        .rule-number {
+            display: inline-block;
+            width: 35px;
+            height: 35px;
+            line-height: 35px;
+            text-align: center;
+            border-radius: 50%;
+            color: #fff;
+            font-weight: bold;
+            font-size: 1.1em;
+            margin-right: 12px;
+        }
+
+        .rule-card:nth-child(1) .rule-number { background: #e94560; }
+        .rule-card:nth-child(2) .rule-number { background: #f5a623; }
+        .rule-card:nth-child(3) .rule-number { background: #50c878; }
+        .rule-card:nth-child(4) .rule-number { background: #4a90d9; }
+        .rule-card:nth-child(5) .rule-number { background: #9b59b6; }
+
+        .rule-title {
+            font-size: 1.4em;
+            font-weight: bold;
+            color: #fff;
+            display: inline;
+        }
+
+        .rule-text {
+            margin-top: 15px;
+            font-size: 1.05em;
+            line-height: 1.7;
+            color: #c0c0c0;
+        }
+
+        .emoji {
+            font-size: 1.3em;
+            margin-right: 8px;
+        }
+
+        .footer {
+            text-align: center;
+            margin-top: 40px;
+            padding: 20px;
+            color: #888;
+            font-size: 0.9em;
+        }
+
+        .footer a {
+            color: #e94560;
+            text-decoration: none;
+        }
+
+        .footer a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+
+        <div class="header">
+            <h1>⚠️ ПРАВИЛА СООБЩЕСТВА — ЧИТАТЬ ВСЕМ ⚠️</h1>
+            <p>Ребята, мы здесь собираемся, чтобы провести время на + вибе. Модераторы — не злые, они просто следят за порядком, чтобы всем было комфортно. Помните: <strong>стример всегда оставляет за собой последнее слово.</strong></p>
+        </div>
+
+        <div class="rule-card">
+            <span class="rule-number">1</span>
+            <span class="rule-title">🚫 БАЗА И ЗАПРЕТКИ</span>
+            <p class="rule-text">Твич — площадка строгая. Перед тем как что-то написать, дважды подумай, не улетит ли канал (либо ты сам) в бан. Весь список банвордов лежит здесь: <a href="banned-words.md" style="color:#e94560;">СПИСОК ЗАПРЕТОК</a>.</p>
+        </div>
+
+        <div class="rule-card">
+            <span class="rule-number">2</span>
+            <span class="rule-title">💛 УВАЖЕНИЕ</span>
+            <p class="rule-text">Мы не приветствуем оскорбление мамы/папы и вообще кого либо из родственников стримера, и чатеров в том числе, жесткий хейт, обсуждения политики и разжигание конфликтов. Уважай других, и тебя будут тоже.</p>
+        </div>
+
+        <div class="rule-card">
+            <span class="rule-number">3</span>
+            <span class="rule-title">👑 МОДЕРКИ И VIP</span>
+            <p class="rule-text">Не нужно клянчить статус или роль в чате — это верный способ их никогда не получить.</p>
+        </div>
+
+        <div class="rule-card">
+            <span class="rule-number">4</span>
+            <span class="rule-title">🔒 БЕЗОПАСНОСТЬ</span>
+            <p class="rule-text">Не кидайте в чат свои (или чужие) номера телефонов, адреса или данные карт. Мы за приватность.</p>
+        </div>
+
+        <div class="rule-card">
+            <span class="rule-number">5</span>
+            <span class="rule-title">🎮 СПОЙЛЕРЫ</span>
+            <p class="rule-text">Не убивайте интерес к игре или фильму. Если стример не просил совета или подсказки — лучше промолчать. Спойлер = мут/бан.</p>
+        </div>
+
+        <div class="footer">
+            <p>Сделано с ❤️ для сообщества</p>
+        </div>
+
+    </div>
+</body>
+</html>
