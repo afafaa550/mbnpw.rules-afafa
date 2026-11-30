@@ -100,9 +100,23 @@
             color: #c0c0c0;
         }
 
-        .emoji {
-            font-size: 1.3em;
-            margin-right: 8px;
+        .ban-button {
+            display: inline-block;
+            margin-top: 15px;
+            padding: 12px 25px;
+            background: linear-gradient(135deg, #e94560, #c0392b);
+            color: #fff !important;
+            text-decoration: none;
+            border-radius: 10px;
+            font-weight: bold;
+            font-size: 1.05em;
+            transition: transform 0.2s, box-shadow 0.2s;
+            box-shadow: 0 4px 15px rgba(233, 69, 96, 0.4);
+        }
+
+        .ban-button:hover {
+            transform: scale(1.05);
+            box-shadow: 0 6px 20px rgba(233, 69, 96, 0.6);
         }
 
         .footer {
@@ -111,15 +125,6 @@
             padding: 20px;
             color: #888;
             font-size: 0.9em;
-        }
-
-        .footer a {
-            color: #e94560;
-            text-decoration: none;
-        }
-
-        .footer a:hover {
-            text-decoration: underline;
         }
     </style>
 </head>
@@ -134,7 +139,10 @@
         <div class="rule-card">
             <span class="rule-number">1</span>
             <span class="rule-title">🚫 БАЗА И ЗАПРЕТКИ</span>
-            <p class="rule-text">Твич — площадка строгая. Перед тем как что-то написать, дважды подумай, не улетит ли канал (либо ты сам) в бан. Весь список банвордов лежит здесь: <a href="banned-words.md" style="color:#e94560;">СПИСОК ЗАПРЕТОК</a>.</p>
+            <p class="rule-text">Твич — площадка строгая. Перед тем как что-то написать, дважды подумай, не улетит ли канал (либо ты сам) в бан. Весь список банвордов лежит здесь:</p>
+            <p>
+                <a href="banned-words.md" class="ban-button">📋 СПИСОК ЗАПРЕТОК</a>
+            </p>
         </div>
 
         <div class="rule-card">
